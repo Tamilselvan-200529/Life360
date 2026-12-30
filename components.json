@@ -1,0 +1,1 @@
+{"$schema":"https://ui.shadcn.com/schema.json","style":"new-york","rsc":false,"tsx":true,"tailwind":{"config":"tailwind.config.cjs","css":"src/style.css","baseColor":"stone","cssVariables":true},"aliases":{"components":"./src/components","ui":"./src/components/ui","utils":"./src/utils","lib":"./src","hooks":"./src/hooks"}}

@@ -1,0 +1,92 @@
+.life-intro{--bg:#f8f7f2;--paper:#fffefa;--text:#202922;--muted:#57655d;--green:#426d5f;--sage:#52796f;--line:#dfe5db;--soft:#e8efe8;--gold:#d4a373;--warn:#a3482b;--serif:Georgia,'Times New Roman',serif;color-scheme:light}
+.dark .life-intro{--bg:#151f1b;--paper:#1e2b26;--text:#f4f3ea;--muted:#c1cec6;--green:#a9dcc7;--sage:#8ec0ad;--line:#394d44;--soft:#293f36;--warn:#ffc1a2;color-scheme:dark}
+.life-intro{background:var(--bg);color:var(--text);font:15px/1.55 'Segoe UI',Arial,sans-serif;margin:0}
+.life-intro h1,.life-intro h2,.life-intro h3,.life-intro h4,.life-intro p{margin:0;overflow-wrap:anywhere}
+.life-intro h1,.life-intro h2{font:normal 36px/1.2 var(--serif);letter-spacing:-.035em}
+.life-intro p,.life-intro small,.life-intro .muted{color:var(--muted)}
+.life-intro svg.lucide{width:19px;height:19px;stroke-width:1.8;flex:none}
+.life-intro .primary,.life-intro .outline-btn,.life-intro .ghost{padding:0 20px;min-height:44px;line-height:1.3;font-weight:600;font-size:14px;border-radius:12px;display:inline-flex;justify-content:center;align-items:center;gap:10px}
+.life-intro .primary{background:#406b5c;color:white}
+.life-intro .primary:hover{background:#315748;color:white;transform:translateY(-1px)}
+.dark .life-intro .primary{background:#a9d8bf;color:#16271e}
+.life-intro .outline-btn:hover,.life-intro .ghost:hover,.life-intro .icon:hover{background:var(--soft)}
+.life-intro .icon{width:40px;height:40px;display:inline-grid;place-items:center;border-radius:12px;flex:none}
+.life-intro .row,.life-intro .cluster,.life-intro .tools,.life-intro .actions,.life-intro .chips{display:flex;align-items:center;gap:12px}
+.life-intro .row{justify-content:space-between}
+.life-intro .cluster,.life-intro .chips{flex-wrap:wrap}
+.life-intro .wrap{width:min(87%,1220px);margin:auto;position:relative}
+.life-intro .site-header{height:92px;display:flex;align-items:center;justify-content:space-between;gap:24px;font-size:14px;font-weight:550;z-index:1}
+.life-intro .site-header nav{display:flex;gap:clamp(18px,2.7vw,42px);margin-left:4%}
+.life-intro .site-header .cluster{gap:22px;flex-wrap:nowrap}
+.life-intro .tools{gap:6px;color:var(--green)}
+.life-intro .tools button:first-child{font-weight:600;min-width:40px;min-height:40px;font-size:14px}
+.life-intro .site-header .tools{padding-right:12px;position:relative}
+.life-intro .site-header .tools:after{content:'';width:1px;height:20px;background:var(--line);position:absolute;right:0}
+.life-intro .brand{display:inline-flex;align-items:center;font:600 32px/1 var(--serif);letter-spacing:-1.6px;white-space:nowrap}
+.life-intro .brand span{color:var(--sage);font-weight:400}
+.life-intro .brand img{margin-right:10px}
+.life-intro .hero{position:relative;isolation:isolate;overflow:hidden}
+.life-intro .landscape{width:76%;height:100%;position:absolute;inset:0 0 0 auto;z-index:-1;mask-image:linear-gradient(transparent,#000 14%,#000 93%,transparent)}
+.dark .life-intro .landscape{filter:brightness(.61) saturate(.8);mask-image:linear-gradient(to right,transparent 14%,#000 54%),linear-gradient(transparent,#000 22%,#000 88%,transparent);mask-composite:intersect}
+.life-intro .hero-copy{padding:clamp(60px,5.6vw,88px) 0 clamp(180px,15vw,238px);position:relative}
+.life-intro .eyebrow{font-size:12px;letter-spacing:.16em;font-weight:650;color:var(--green);text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.life-intro .eyebrow:after{content:'';height:1px;width:50px;background:var(--gold)}
+.life-intro .hero h1{font-size:clamp(46px,5.18vw,78px);line-height:1.08;letter-spacing:-.055em;margin:23px 0 29px}
+.life-intro .hero h1 em{color:var(--green);letter-spacing:-.052em}
+.life-intro .hero h1 span{display:inline-block;position:relative}
+.life-intro .hero h1 span svg{position:absolute;width:113%;bottom:-9px;left:-4%}
+.life-intro .hero p{font-size:clamp(18px,1.45vw,22px);letter-spacing:-.02em;line-height:1.55}
+.life-intro .actions{margin-top:32px;gap:28px}
+.life-intro .actions a{display:flex;align-items:center;gap:9px;font-weight:550}
+.life-intro .actions a svg{width:24px;height:24px;color:var(--green)}
+.life-intro .actions button{padding:0 25px;min-height:54px;font-size:16px;gap:18px;box-shadow:0 5px 16px #2147381c}
+.life-intro .preview-wrap{margin-top:clamp(-136px,-9.6vw,-98px);max-width:1140px}
+.life-intro .sample{display:grid;grid-template-columns:19% minmax(0,1fr);border:7px solid color-mix(in srgb,var(--paper) 62%,transparent);background:color-mix(in srgb,var(--soft) 66%,transparent);box-shadow:0 16px 56px #273c3020,0 0 0 1px #32463112;border-radius:28px;overflow:hidden;backdrop-filter:blur(10px)}
+.life-intro .sample aside{background:var(--paper);padding:28px 18px;color:var(--muted);border-right:1px solid var(--line)}
+.life-intro .sample .brand{font-size:24px;color:var(--text);margin:0 0 23px 12px}
+.life-intro .sample .brand img{width:29px;height:29px}
+.life-intro .sample aside div,.life-intro .sample h4,.life-intro .sample-item{display:flex;align-items:center;gap:10px;font-size:14px}
+.life-intro .sample aside div{padding:10px 14px;margin-bottom:4px}
+.life-intro .sample aside div:first-of-type{background:var(--soft);border-radius:9px;color:var(--green);font-weight:600}
+.life-intro .sample-main{padding:32px 4%;background:var(--bg)}
+.life-intro .sample h2{font-size:clamp(24px,2.4vw,36px)}
+.life-intro .sample p{margin-top:5px;font-size:14px}
+.life-intro .sample-label{color:var(--green);background:var(--soft);border-radius:40px;padding:6px 14px;font-size:13px}
+.life-intro .morning.lucide{display:inline-block;color:#cd9144;width:28px;height:28px;vertical-align:middle}
+.life-intro .sample-cards,.life-intro .feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.life-intro .sample-cards>div{padding:20px;border-radius:16px;background:var(--paper);border:1px solid var(--line)}
+.life-intro .sample-cards>div:nth-child(2){background:var(--soft)}
+.life-intro .sample h4{margin-bottom:18px;font-size:16px}
+.life-intro .sample h4 svg{color:var(--sage)}
+.life-intro .sample-item{margin-top:12px;font-size:13px}
+.life-intro .sample-item span,.life-intro .dots span{border:1px solid var(--line);border-radius:6px;width:18px;height:18px;display:grid;place-items:center}
+.life-intro .dots{display:flex;justify-content:space-between;margin:16px 0}
+.life-intro .dots span{border-radius:50%;background:var(--paper);width:23px;height:23px}
+.life-intro .sample-item span:has(svg),.life-intro .dots span:has(svg){background:#52796f;color:white}
+.life-intro .dots svg.lucide,.life-intro .sample-item svg.lucide{width:14px;height:14px}
+.life-intro .faces{font-size:clamp(17px,1.58vw,24px);margin-top:15px}
+.life-intro .track{height:7px;border-radius:12px;background:var(--line);overflow:hidden}
+.life-intro .track i{height:100%;display:block;background:var(--sage);border-radius:inherit;transition:width .35s}
+.life-intro .features svg.lucide:not(button svg){color:var(--green);width:28px;height:28px}
+.life-intro :lang(ta) h1,.life-intro :lang(ta) h2,.life-intro :lang(ta) h3,.life-intro :lang(ta) .eyebrow{letter-spacing:0;line-height:1.45}
+html[lang=ta] .life-intro .hero h1{font-size:clamp(28px,3.45vw,54px)}
+html[lang=ta] .life-intro .hero p{font-size:16px;max-width:46%}
+html[lang=ta] .life-intro .site-header nav{gap:16px;font-size:12px;margin:0}
+@media(max-width:1100px){
+ .life-intro .site-header nav{display:none}.life-intro .sample-cards{gap:10px}.life-intro .sample-cards>div{padding:14px}.life-intro .sample aside{padding:24px 8px}.life-intro .wrap{width:91%}.life-intro .sample aside div{padding:10px 9px}
+}
+@media(max-width:860px){
+ .life-intro .sample{grid-template-columns:1fr}.life-intro .sample aside{display:none}.life-intro .sample-main{padding:22px}.life-intro .hero h1{font-size:5.6vw}.life-intro .hero-copy{padding:54px 0 146px}.life-intro .landscape{width:85%;right:-9%}.life-intro .sample h4{font-size:14px}
+}
+@media(max-width:700px){
+ .life-intro .wrap{width:90%}.life-intro .site-header{height:72px;gap:8px}.life-intro .brand{font-size:25px}.life-intro .brand img{width:31px;height:31px;margin-right:6px}.life-intro .site-header .cluster{gap:6px;font-size:13px}.life-intro .site-header .primary,.life-intro .site-header .tools:after{display:none}.life-intro .tools{gap:0}.life-intro .site-header .tools{padding:0}.life-intro .tools button:first-child{font-size:12px}
+ .life-intro .hero-copy{text-align:center;padding:36px 0 clamp(245px,65vw,345px)}.life-intro .eyebrow,.life-intro .actions{justify-content:center}.life-intro .eyebrow{font-size:10px}.life-intro .eyebrow:after{display:none}
+ .life-intro .hero h1{font-size:8.75vw;margin:18px 0 23px;line-height:1.17}.life-intro .hero p{font-size:16px}.life-intro .hero h1 span svg{bottom:-6px}
+ .life-intro .actions{gap:18px;margin-top:24px}.life-intro .actions button{font-size:14px;min-height:48px;gap:8px;padding:0 15px}.life-intro .actions a{font-size:13px;gap:5px}
+ .life-intro .landscape{top:auto;bottom:0;width:139%;right:-1%;height:clamp(285px,76vw,402px);mask-image:linear-gradient(transparent,#000 23%,#000 95%,transparent)}
+ .life-intro .preview-wrap{margin-top:-43px}.life-intro .sample{border-width:4px;border-radius:19px}.life-intro .sample-main{padding:17px}.life-intro .sample h2{font-size:21px}.life-intro .morning.lucide{width:19px;height:19px}.life-intro .sample p{font-size:12px}.life-intro .sample-label{font-size:10px;padding:4px 8px}.life-intro .sample-cards{grid-template-columns:1fr;margin-top:16px}.life-intro .sample-cards>div+div{display:none}.life-intro .features>.row{align-items:flex-start;flex-direction:column}
+ html[lang=ta] .life-intro .hero h1{font-size:5.3vw}html[lang=ta] .life-intro .hero p{max-width:none;font-size:13px}html[lang=ta] .life-intro .actions{flex-wrap:wrap}html[lang=ta] .life-intro .actions>*{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){}
+
+.life-intro {padding-bottom:48px;overflow:hidden}.life-intro .wrap {max-width:1220px}.life-intro .preview-wrap{max-width:1140px}.life-intro .hero h1{word-spacing:.06em}.life-intro .primary{display:inline-flex;align-items:center;justify-content:center}.life-intro .site-header .primary {height:44px;padding:0 18px;gap:8px}.life-intro .sample {text-align:left}.life-intro .actions a.primary {font-size:16px;padding:0 24px;min-height:52px;border-radius:12px;color:white}.life-intro .actions a.primary svg{color:inherit}.dark .life-intro .actions a.primary{color:#16271e}@media(max-width:700px){.life-intro .site-header .primary{display:none}.life-intro .actions a.primary {font-size:14px;padding:0 14px;min-height:46px}}

@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+ --bg:#F8F7F2; --bg-elevated:#fffefa; --bg-muted:#edf0e9;
+ --text:#202922; --text-soft:#44574d; --text-muted:#58685f;
+ --primary:#436e61; --primary-fg:white; --border:#dce4dc;
+ --accent:#D4A373; --muted:var(--text-muted); --soft:var(--text-soft);
+ color-scheme:light
+}
+.dark {
+ --bg:#131f1a; --bg-elevated:#1d2c25; --bg-muted:#273b32;
+ --text:#f8f7f2; --text-soft:#d6e4da; --text-muted:#b2c7ba;
+ --primary:#a8d7bf; --primary-fg:#15281d; --border:#374d40;
+ color-scheme:dark
+}
+@layer base{
+ body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,sans-serif}
+ html{scroll-padding-top:80px}
+ h1,h2,h3,p,li,span{overflow-wrap:anywhere}
+ button:disabled{opacity:.5;cursor:default}
+ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #b77e42;outline-offset:2px}
+ input,textarea,select{accent-color:#52796f;max-width:100%;min-width:0}
+}
+@layer components{
+ .primary,.outline-btn,.ghost{min-height:42px;padding:10px 17px;font-size:14px;font-weight:600;transition:.2s}
+ .primary{background:var(--primary);color:var(--primary-fg)}
+ .primary:hover{filter:brightness(.93)}
+ .outline-btn{border:1px solid var(--border);background:var(--bg-elevated)}
+ .outline-btn:hover,.ghost:hover{background:var(--bg-muted)}
+ .surface{background:var(--bg-elevated);border:1px solid var(--border);border-radius:20px;box-shadow:0 5px 20px #24342706;min-width:0}
+ .field{display:block;width:100%;border:1px solid var(--border);border-radius:12px;min-height:44px;background:var(--bg);padding:10px 12px;font-size:14px}
+ .field:focus{border-color:var(--primary)}
+ .label-text{display:block;font-size:14px;font-weight:600;color:var(--text-soft);margin-bottom:6px}
+ .text-soft{color:var(--text-soft)}.text-muted{color:var(--text-muted)}
+ .bg-canvas{background:var(--bg)}.bg-muted-surface{background:var(--bg-muted)}
+ .no-scrollbar{scrollbar-width:none}
+}
+@media (max-width:700px){.field{font-size:16px}.surface{padding:16px}main{min-width:0}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+:root{--border-strong:var(--border)} .outline-btn:is(.w-8,.w-9,.w-10){padding:0;min-width:36px;min-height:36px}html:has(dialog[open]){overflow:hidden}
